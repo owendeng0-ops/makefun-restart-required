@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Restart Required to Update: The Honest One-Line Popup.
+"""Restart Required to Update: The Honest One-Line Popup — entry program.
 
-Writes a single line to /output/entry.txt.
+Writes the single popup line to /output/entry.txt.
 Gate: UTF-8 text, 1-199 characters, not only whitespace.
 """
 import os
